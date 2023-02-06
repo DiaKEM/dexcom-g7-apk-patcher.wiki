@@ -1,6 +1,4 @@
-# Dexcom G7 HOWTO
-
-## **!!! THIS HOWTO IS EXPERIMENTAL AND IN DEVELOPEMENT !!! USE AT YOUR OWN RISK !!!**
+# **!!! THIS HOWTO IS EXPERIMENTAL AND IN DEVELOPEMENT !!! USE AT YOUR OWN RISK !!!**
 
 ##   Fundamentals in advance
 In spring 2022, the Dexcom G7 received its CE certificate and was sold at the end of October '22.

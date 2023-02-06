@@ -40,7 +40,8 @@ This modified version of AAPs can be found [here](https://github.com/DiaKEM/dexc
 To create this version you have to follow the instructions, but you have to change the following when downloading the code from Github ([described here](https://androidaps.readthedocs.io/en/latest/Installing-AndroidAPS/Building-APK.html#id4)):
 * Copy the following URL ```https://github.com/DiaKEM/dexcom-g7-aaps``` and paste it into the URL textbox (3) in Android Studio.
 * Follow the rest as mentioned to compile the modified AAPS version with G7 support.
-* 
+
+
 ### Settings for AndroidAPS and smoothing of glucose values
 - Select 'BYODA' in the configuration generator.
 - If AAPS does not receive any values, switch to another BG source and then back to 'BYODA' to invoke the query for approving data exchange between AAPS and BYODA.

@@ -3,7 +3,9 @@
 ##   Fundamentals in advance
 In spring 2022, the Dexcom G7 received its CE certificate and was sold at the end of October '22.
 
-Noteworthy is the fact that the G7 system, compared to the G6, does not smooth the values, neither in the app, nor in the reader. More details about this [here](https://www.dexcom.com/en-us/faqs/why-does-past-cgm-data-look-different-from-past-data-on-receiver-and-follow-app). Consequently, the values have to be smoothed to be able to use them sensibly in AAPS. There are **two** possibilities (as of 02/'23).
+Noteworthy is the fact that the G7 system, compared to the G6, does not smooth the values, neither in the app, nor in the reader. More details about this [here](https://www.dexcom.com/en-us/faqs/why-does-past-cgm-data-look-different-from-past-data-on-receiver-and-follow-app). Consequently, the values have to be smoothed to be able to use them sensibly in AAPS.
+
+There are **two** possibilities (as of 02/'23):
 
 ```mermaid
 graph LR
